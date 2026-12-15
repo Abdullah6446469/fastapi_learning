@@ -1,0 +1,15 @@
+{
+  "model_name": "DigitsInferenceMLP",
+  "dataset": "sklearn.datasets.load_digits",
+  "feature_dim": 64,
+  "num_classes": 10,
+  "train_samples": 1437,
+  "test_samples": 360,
+  "epochs": 35,
+  "seed": 42,
+  "test_accuracy": 0.9806,
+  "test_macro_f1": 0.9804,
+  "pytorch_onnx_max_abs_diff": 0.0,
+  "model_sha256": "ebeb40674aeaa49c7ed53e1a430ec7af753e28046c58c0d094706ab95783f26b",
+  "created_at_utc": "2026-12-15T14:05:58.964694+00:00"
+}
