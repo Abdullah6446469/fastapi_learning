@@ -5,12 +5,16 @@ ENV PYTHONDONTWRITEBYTECODE=1 \
 
 WORKDIR /app
 
+# Runtime-only install: no PyTorch, the model ships as a pre-built ONNX artifact.
 COPY pyproject.toml README.md ./
 COPY src ./src
-
 RUN pip install --no-cache-dir --upgrade pip \
-    && pip install --no-cache-dir . \
-    && python -m ml_service.train
+    && pip install --no-cache-dir .
+
+COPY artifacts ./artifacts
+
+RUN useradd --create-home --uid 10001 appuser
+USER appuser
 
 EXPOSE 8000
 
