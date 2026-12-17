@@ -1,5 +1,7 @@
 # FastAPI ONNX Inference Microservice
 
+[![FastAPI ML Service CI](https://github.com/Abdullah6446469/fastapi_learning/actions/workflows/ci.yml/badge.svg)](https://github.com/Abdullah6446469/fastapi_learning/actions/workflows/ci.yml) ![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)
+
 Async FastAPI + ONNX Runtime inference service featuring **adaptive request micro-batching**, embedded preprocessing to eliminate training-serving skew, strict Pydantic v2 validation, Prometheus `/metrics`, Docker packaging, and automated CI.
 
 ## Architecture
